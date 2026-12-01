@@ -1,0 +1,7 @@
+Luanti 5.17.0 engine load passed.
+Final installed world copy: 12/12 safe destination landings.
+Board, map, 3 return pads, 12 panels: 17/17 installed.
+Solid-wall landing rejection passed.
+Content parity and JavaScript syntax checks passed.
+Manual player interaction and visual review remain.
+Approved laboratory photographs and unprovided program URLs remain missing.

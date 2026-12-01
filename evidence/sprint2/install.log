@@ -1,0 +1,158 @@
+
+
+-------------
+  Separator
+-------------
+
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\math.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\vector.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\vector2.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\strict.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\serialize.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\misc_helpers.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\init.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\constants.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\item_s.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\item.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\register.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\register.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\after.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\metatable.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\mod_storage.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\item_entity.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\deprecated.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\misc_s.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\misc.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\privileges.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\auth.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\chatcommands.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\chat.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\information_formspecs.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\static_spawn.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\detached_inventory.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\falling.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\features.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\voxelarea.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\forceloading.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\hud.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\knockback.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\async.lua"
+2026-11-30 20:41:02: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\death_screen.lua"
+2026-11-30 20:41:02: WARNING[Main]: Undeclared global variable "weve" accessed at ...ject-TEB\3351 Project - TEB\worldmods\weve_tour\init.lua:1
+2026-11-30 20:41:03: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\math.lua"
+2026-11-30 20:41:03: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\vector.lua"
+2026-11-30 20:41:03: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\vector2.lua"
+2026-11-30 20:41:03: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\strict.lua"
+2026-11-30 20:41:03: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\serialize.lua"
+2026-11-30 20:41:03: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\misc_helpers.lua"
+2026-11-30 20:41:03: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\metatable.lua"
+2026-11-30 20:41:03: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\async\game.lua"
+2026-11-30 20:41:03: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\constants.lua"
+2026-11-30 20:41:03: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\item_s.lua"
+2026-11-30 20:41:03: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\misc_s.lua"
+2026-11-30 20:41:03: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\features.lua"
+2026-11-30 20:41:03: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\voxelarea.lua"
+2026-11-30 20:41:03: ACTION[Main]: World at [C:\Users\shawn\OneDrive\Documents\3351-Project-TEB\3351 Project - TEB]
+2026-11-30 20:41:03: ACTION[Main]: Server for gameid="minetest" listening on 127.0.0.1:30137.
+2026-11-30 20:41:03: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\math.lua"
+2026-11-30 20:41:03: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\vector.lua"
+2026-11-30 20:41:03: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\vector2.lua"
+2026-11-30 20:41:03: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\strict.lua"
+2026-11-30 20:41:03: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\serialize.lua"
+2026-11-30 20:41:03: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\misc_helpers.lua"
+2026-11-30 20:41:03: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\emerge\init.lua"
+2026-11-30 20:41:03: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\constants.lua"
+2026-11-30 20:41:03: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\item_s.lua"
+2026-11-30 20:41:03: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\misc_s.lua"
+2026-11-30 20:41:03: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\features.lua"
+2026-11-30 20:41:03: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\voxelarea.lua"
+2026-11-30 20:41:03: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\register.lua"
+2026-11-30 20:41:03: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\emerge\register.lua"
+2026-11-30 20:41:03: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\emerge\env.lua"
+2026-11-30 20:41:03: ACTION[Emerge-0]: WEVE_INSTALL 13/17
+2026-11-30 20:41:11: ACTION[Main]: Server: Shutting down
+
+
+-------------
+  Separator
+-------------
+
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\math.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\vector.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\vector2.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\strict.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\serialize.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\misc_helpers.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\init.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\constants.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\item_s.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\item.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\register.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\register.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\after.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\metatable.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\mod_storage.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\item_entity.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\deprecated.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\misc_s.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\misc.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\privileges.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\auth.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\chatcommands.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\chat.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\information_formspecs.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\static_spawn.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\detached_inventory.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\falling.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\features.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\voxelarea.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\forceloading.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\hud.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\knockback.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\async.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\death_screen.lua"
+2026-11-30 20:41:29: WARNING[Main]: Undeclared global variable "weve" accessed at ...ject-TEB\3351 Project - TEB\worldmods\weve_tour\init.lua:1
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\math.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\vector.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\vector2.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\strict.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\serialize.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\misc_helpers.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\metatable.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\async\game.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\constants.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\item_s.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\misc_s.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\features.lua"
+2026-11-30 20:41:29: WARNING[Main]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\voxelarea.lua"
+2026-11-30 20:41:29: ACTION[Main]: World at [C:\Users\shawn\OneDrive\Documents\3351-Project-TEB\3351 Project - TEB]
+2026-11-30 20:41:29: ACTION[Main]: Server for gameid="minetest" listening on 127.0.0.1:30137.
+2026-11-30 20:41:29: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\math.lua"
+2026-11-30 20:41:29: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\vector.lua"
+2026-11-30 20:41:29: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\vector2.lua"
+2026-11-30 20:41:29: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\strict.lua"
+2026-11-30 20:41:29: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\serialize.lua"
+2026-11-30 20:41:29: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\misc_helpers.lua"
+2026-11-30 20:41:29: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\emerge\init.lua"
+2026-11-30 20:41:29: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\constants.lua"
+2026-11-30 20:41:29: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\item_s.lua"
+2026-11-30 20:41:29: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\misc_s.lua"
+2026-11-30 20:41:29: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\features.lua"
+2026-11-30 20:41:29: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\game\voxelarea.lua"
+2026-11-30 20:41:29: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\common\register.lua"
+2026-11-30 20:41:29: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\emerge\register.lua"
+2026-11-30 20:41:29: WARNING[Emerge-0]: No SHA256 known for builtin file "C:\Users\shawn\AppData\Local\luanti\5.17.0\bin\..\builtin\emerge\env.lua"
+2026-11-30 20:41:29: ACTION[Emerge-0]: WEVE_PANEL P01 (-63,11,16)
+2026-11-30 20:41:29: ACTION[Emerge-0]: WEVE_PANEL P02 (-84,11,26)
+2026-11-30 20:41:29: ACTION[Emerge-0]: WEVE_PANEL P03 (-34,11,26)
+2026-11-30 20:41:29: ACTION[Emerge-0]: WEVE_PANEL P04 (-84,16,26)
+2026-11-30 20:41:29: ACTION[Emerge-0]: WEVE_PANEL P05 (-115,11,-7)
+2026-11-30 20:41:29: ACTION[Emerge-0]: WEVE_PANEL P06 (-126,11,-4)
+2026-11-30 20:41:29: ACTION[Emerge-0]: WEVE_PANEL P07 (-108,11,-4)
+2026-11-30 20:41:29: ACTION[Emerge-0]: WEVE_PANEL P08 (-115,11,6)
+2026-11-30 20:41:29: ACTION[Emerge-0]: WEVE_PANEL P09 (-16,11,-28)
+2026-11-30 20:41:29: ACTION[Emerge-0]: WEVE_PANEL P10 (-22,11,-28)
+2026-11-30 20:41:29: ACTION[Emerge-0]: WEVE_PANEL P11 (-67,11,-29)
+2026-11-30 20:41:29: ACTION[Emerge-0]: WEVE_PANEL P12 (-93,13,-27)
+2026-11-30 20:41:29: ACTION[Emerge-0]: WEVE_INSTALL 17/17
+2026-11-30 20:41:37: ACTION[Main]: Server: Shutting down
