@@ -26,3 +26,11 @@ Run `python tests/check_content.py` and `node --check companion/script.js`. Data
 ## Engine verification
 
 Luanti 5.17.0 loaded the mod successfully. All twelve destination landing searches passed, a solid-wall test was rejected, and three return pads and the board were placed in the isolated runtime world. The actual world installation receipt is in `evidence/sprint2/install.log`. Manual visual and player interaction review remains.
+
+## Sprint 3 handover resources
+
+- [Visitor guide](docs/user-help.md)
+- [Staff content editing in five steps](docs/content-editing.md)
+- [Maintainer and release guide](docs/maintainer-guide.md)
+- [Five-user test protocol](docs/usability-test.md)
+- [Final review and handover worksheet](docs/final-review.md)

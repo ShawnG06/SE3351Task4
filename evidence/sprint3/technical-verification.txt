@@ -1,0 +1,8 @@
+Sun Dec  6 20:31:23 UTC 2026
+PASS: 12 unique destinations, four per building, companion parity, coordinates and configured photographs
+PASS: 12 unique destinations, four per building, companion parity, coordinates and configured photographs
+PASS: refreshed information panel uses edited POI; unrelated POI unchanged (Lua API stand-in)
+PASS: source repository unchanged by isolated content-edit test
+PASS: companion JavaScript syntax
+PASS: companion rendering and search/filter logic (12, 4, 1, 0 destinations; DOM stand-in)
+Browser launch unavailable: Chromium binary missing. Current Luanti engine unavailable. Manual player, keyboard and teammate checks remain.
